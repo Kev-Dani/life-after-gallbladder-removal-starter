@@ -1,0 +1,18 @@
+{
+  "name": "life-after-gallbladder-removal-starter",
+  "displayName": "Life After Gallbladder Removal: Eating, Exercise & Recovery - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, friendly, evidence-based introduction for adults who are having, or have had, their gallbladder removed. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/life-after-gallbladder-removal-starter",
+  "supportUrl": "https://github.com/Kev-Dani/life-after-gallbladder-removal-starter/issues",
+  "keywords": [
+    "gallbladder removal",
+    "recovery",
+    "digestion",
+    "surgery",
+    "health education"
+  ]
+}
